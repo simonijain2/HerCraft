@@ -20,7 +20,7 @@ Intuitive interface for product management and customer engagement.
 2.Community Networking:
 ----------------------
 Discussion forums, mentorship opportunities, and virtual events.
-Safe and collaborative space for peer connections.
+Safe and collaborative space for peer connections and accesibility.
 
 3.Learning Resources:
 ---------------------
